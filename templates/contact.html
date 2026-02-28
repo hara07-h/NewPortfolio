@@ -1,0 +1,93 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="page-background">
+    <div class="contact-section">
+        <h1>📞 Contact Page</h1>
+
+        <p class="intro-text">For any queries, feel free to reach out:</p>
+
+        <div class="phone-numbers">
+            <p><a href="tel:8327776401">📱 8327776401</a></p>
+        
+        </div>
+
+        <div class="email-section">
+            <p>Email us at: <a href="mailto:haraprasad707@gmail.com">haraprasad707@gmail.com</a></p>
+        </div>
+    </div>
+</div>
+
+<style>
+    body {
+        background: radial-gradient(circle at top left, #5b7909, #16815c);
+        min-height: 100vh;
+        margin: 0;
+    }
+
+    .page-background {
+        background: linear-gradient(to bottom right, #d65f75, #8222ab);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 0;
+    }
+
+    .contact-section {
+        background: rgba(255, 255, 255, 0.12);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+        text-align: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: #bb8705;
+        max-width: 600px;
+        width: 90%;
+        animation: fadeInDown 1s ease-out;
+    }
+
+    .contact-section h1 {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+        color: #ebdeb8;
+    }
+
+    .intro-text {
+        font-size: 1.2rem;
+        margin-bottom: 25px;
+    }
+
+    .phone-numbers p,
+    .email-section p {
+        font-size: 1.1rem;
+        margin: 12px 0;
+    }
+
+    .phone-numbers a,
+    .email-section a {
+        color: #ffff8d;
+        text-decoration: none;
+        font-weight: bold;
+        transition: color 0.3s ease;
+    }
+
+    .phone-numbers a:hover,
+    .email-section a:hover {
+        color: #fff;
+    }
+
+    @keyframes fadeInDown {
+        0% {
+            opacity: 0;
+            transform: translateY(-30px);
+        }
+        100% {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+{% endblock content %}

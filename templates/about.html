@@ -1,0 +1,155 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="about-bg">
+  <div class="bio-section">
+    <h1 class="animated-title">🎓 About Me</h1>
+    <p>Hi! I'm <strong>HARA PRASAD SAHU</strong> from <strong>Khallikote, Ganjam</strong>. A passionate learner who loves exploring the world of technology and development.</p>
+
+    <h2 class="section-title">📚 Education</h2>
+    <ul class="animated-list">
+      <li>✅ Completed schooling at <strong>SSVM BIKRAMPUR</strong> (Class 1–5)</li>
+      <li>✅ Matriculation at <strong>OAV Khallikote</strong></li>
+      <li>✅ Intermediate at <strong>GVEMS Berhampur</strong></li>
+      <li>🎓 Currently pursuing <strong>B.Tech at GIET University, Gunupur</strong></li>
+    </ul>
+
+    <h3 class="section-subtitle">🏆 Achievements</h3>
+    <ul class="animated-list">
+      <li>⭐ Scored <strong>79%</strong> in 10th class</li>
+      <li>⭐ Scored <strong>69%</strong> in Intermediate</li>
+    </ul>
+
+    <!-- ✅ New Skills Section -->
+    <h3 class="section-subtitle">💡 Skills</h3>
+    <ul class="animated-list">
+      <li>✅ <strong>C</strong> (Programming Language)</li>
+      <li>✅ <strong>DSA</strong> (Data Structures and Algorithms)</li>
+      <li>✅ <strong>Flask</strong> (Python Web Framework)</li>
+      <li>✅ <strong>Python</strong> (Programming Language)</li>
+    </ul>
+
+  </div>
+</div>
+
+<!-- Embedded Custom Styles -->
+<style>
+  body {
+        background: radial-gradient(circle at top left, #42cde8, #11c863);
+        min-height: 100vh;
+        margin: 0;
+    }
+
+  .about-bg {
+    background: linear-gradient(135deg, #c71852 0%, #34099e 100%);
+    min-height: 100vh;
+    padding: 60px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .bio-section {
+    background: rgba(89, 17, 204, 0.962);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(15, 1, 42, 0.15);
+    max-width: 800px;
+    width: 100%;
+    font-family: 'Segoe UI', sans-serif;
+    color: #333;
+    animation: fadeInUp 1.2s ease-out;
+  }
+
+  .animated-title {
+    font-size: 2.8rem;
+    font-weight: bold;
+    color: #9681a3;
+    margin-bottom: 25px;
+    text-align: center;
+  }
+
+  .section-title {
+    font-size: 2rem;
+    margin-top: 40px;
+    color: #091017;
+  }
+
+  .section-subtitle {
+    font-size: 1.8rem;
+    margin-top: 35px;
+    color: #f57c00;
+  }
+
+  .bio-section p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    text-align: justify;
+    color: #a5d2f8;
+  }
+
+  .bio-section ul {
+    list-style: none;
+    padding-left: 0;
+  }
+
+  .animated-list li {
+    font-size: 1.1rem;
+    background: #f1f1f1;
+    padding: 12px 20px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    position: relative;
+    animation: fadeIn 0.5s ease-out;
+  }
+
+  .animated-list li:hover {
+    background: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  strong {
+    color: #ad9bb8;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(40px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateX(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  /* Mobile responsive */
+  @media (max-width: 576px) {
+    .bio-section {
+      padding: 25px;
+    }
+
+    .animated-title {
+      font-size: 2rem;
+    }
+
+    .section-title, .section-subtitle {
+      font-size: 1.5rem;
+    }
+  }
+</style>
+{% endblock %}
